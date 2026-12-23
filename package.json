@@ -1,0 +1,1 @@
+{"description":"Spreadsheet cleaning with type inference, per cell provenance, reversible transforms, and a before and after quality report.","engines":{"node":">=22"},"license":"MIT","name":"cleancolumns","scripts":{"demo":"node src/cli.ts demo","eval":"node src/cli.ts eval","test":"node --test"},"type":"module","version":"0.1.0"}

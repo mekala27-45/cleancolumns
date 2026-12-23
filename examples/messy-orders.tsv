@@ -1,0 +1,27 @@
+order_id	city	amount	discount	paid	ordered_on	email
+1000	 New York 	$40.00	N/A	Yes	13/02/2026	Customer0@Example.COM
+1001	New York	77 USD	 12.5% 	TRUE	2026-02-14	customer1@example.com
+1002	new york	 $ 114.50 	0%	y	15-Feb-2026	customer2@example.com
+1003	New York	$151.25	10%	No	16/02/2026	customer3@example.com
+1004	New York	$188.00	 12.5% 	Yes	2026-02-17	customer4@example.com
+1005	Austin	$9,999.00	N/A	TRUE	18-Feb-2026	customer5@example.com
+1006	 NEW YORK 	 $ 102.50 	10%	y	19/02/2026	customer6@example.com
+1007	austin	$139.25	unknown	No	2026-02-20	Customer7@Example.COM
+1008	New York	$176.00	0%	Yes	21-Feb-2026	customer8@example.com
+1009	New York	53 USD	10%	 maybe 	22/02/2026	customer9@example.com
+1010	new york	 $ 90.50 	N/A	y	2026-02-23	customer10@example.com
+1011	Austin	$127.25	0%	No	24-Feb-2026	customer11@example.com
+1012	 New York 	$164.00	10%	Yes	25/02/2026	customer12@example.com
+1013	Austin	41 USD	 12.5% 	TRUE	2026-02-26	customer13@example.com
+1014	NEW YORK	 $ 78.50 	0%	y	27-Feb-2026	Customer14@Example.COM
+1015	austin	$115.25	N/A	No	13/02/2026	customer15@example.com
+1016	New York	$152.00	 12.5% 	Yes	2026-02-14	customer16@example.com
+1017	New York	189 USD	0%	TRUE	15-Feb-2026	customer17@example.com
+1018	 new york 	 $ 66.50 	10%	y	16/02/2026	customer18@example.com
+1019	Austin	$103.25	 12.5% 	No	2026-02-17	customer19@example.com
+1020	New York	$140.00	N/A	Yes	18-Feb-2026	customer20@example.com
+1021	Austin	177 USD	10%	TRUE	19/02/2026	Customer21@Example.COM
+1022	NEW YORK	 $ 54.50 	 12.5% 	y	2026-02-20	customer22@example.com
+1023	austin	$91.25	0%	No	21-Feb-2026	customer23@example.com
+1002	new york	 $ 114.50 	0%	y	15-Feb-2026	customer2@example.com
+1002	new york	 $ 114.50 	0%	y	15-Feb-2026	customer2@example.com
